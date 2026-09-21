@@ -12,10 +12,10 @@ This code implements a heuristic approach based on Grey Systems Theory to solve 
 - Python implementation scripts for the Grey COMSOAL algorithm and regret-based ranking procedure.
 - To run the code properly, ensure that all the following files are located in the **same directory (side by side)**:
 - `main_app.py` (The main execution script)
-- - grey_comparison.py (Required module for grey comparison and ranking procedures)
-- 'grey_number_operation.py' (Required module for grey arithmetic)
+- `grey_comparison.py` (Required module for grey comparison and ranking procedures)
+- `grey_number_operation.py` (Required module for grey arithmetic)
 - `line_balancing.py`((Required module for entering line balancing data)
-- 'comsol.py' (the main algorithem)
+- `comsol.py` (the main algorithem)
 - `GreyCOMSOAL_48tasks.json` (The 48-task test instance used for scalability and sensitivity analysis)
 
 
