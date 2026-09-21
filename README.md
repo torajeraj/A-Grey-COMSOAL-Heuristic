@@ -22,8 +22,11 @@ This code implements a heuristic approach based on Grey Systems Theory to solve 
 ## Usage
 1. Before running the algorithm, ensure you have Python installed along with the required libraries.
 2. Ensure you have Python installed.
-3. Load the dataset (e.g., `GreyCOMSOAL_48tasks.json`).
-4. Run the main script to reproduce the station-task assignments and iteration summaries (e.g., 30 independent iterations).
+3. Ensure that all Python script files (including main.py, grey_compar.py, and any other helper files) as well as the JSON dataset are placed together in the same folder.
+4. Open your terminal or command prompt in that directory.
+5. Execute the main script:
+6. Load the dataset ( `GreyCOMSOAL_48tasks.json`).
+7. Run the model
    
 ## Manuscript Status
 This repository serves as supplemental material to support the manuscript titled:
