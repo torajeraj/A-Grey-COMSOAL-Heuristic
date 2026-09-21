@@ -32,5 +32,3 @@ This code implements a heuristic approach based on Grey Systems Theory to solve 
 This repository serves as supplemental material to support the manuscript titled:
 **"Assembly Line Balancing with Grey Task Times: A Grey COMSOAL Heuristic"**  
 *Status:* Currently under peer review at *Grey Systems: Theory and Application*.
-
-*Note:* This code is provided for reproducibility and transparency purposes. Please contact the corresponding author for any inquiries regarding the implementation.
